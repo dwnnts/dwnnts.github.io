@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+				<title>Dawn — Danao | dwnnts</title>
+				<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+					<style>
+						*{margin:0;padding:0;box-sizing:border-box}
+						body{font-family:'Geist',sans-serif;background:#fdfbf7;color:#111;-webkit-font-smoothing:antialiased}
+						:root{--peach:#ffddd2;--sage:#d8e2dc;--blue:#dbe7f5;--lav:#e8d9f1;--cream:#fdfbf7;--ink:#111;--green:#00c950}
+						.slide{min-height:100vh;width:100%;display:flex;align-items:center;justify-content:center;padding:40px 20px;position:relative}
+						.container{width:100%;max-width:1150px;margin:0 auto;z-index:2}
+						.eyebrow{font-family:'Geist Mono';font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#999;margin-bottom:20px}
+						/* HERO PASTEL MINIMAL */
+						.hero{background:var(--cream)}
+						.hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:48px;align-items:center}
+						.hero h1{font-family:'Instrument Serif';font-size:clamp(54px,8.5vw,108px);line-height:0.88;font-weight:400;letter-spacing:-0.04em}
+						.hero h1 i{font-style:italic;color:#b0a9a0}
+						.hero h1 .hl{background:var(--peach);padding:0 14px;border-radius:8px;transform:rotate(-1.2deg);display:inline-block}
+						.hero p{margin-top:22px;color:#777;font-size:clamp(16px,1.8vw,18px);line-height:1.6;font-weight:300;max-width:420px}
+						.meta{margin-top:28px;display:flex;flex-direction:column;gap:12px}
+						.meta div{font-family:'Geist Mono';font-size:11px;color:#aaa;letter-spacing:0.08em;text-transform:uppercase}
+						.meta div b{color:#111;font-size:13px;font-weight:500;text-transform:none;font-family:'Geist';margin-left:8px}
+						.qr-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+						.qr-card{background:white;border:1px solid #ece8e1;border-radius:18px;padding:14px;text-align:center;transition:0.2s}
+						.qr-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,0.06)}
+						.qr-card img{width:100%;border-radius:10px}
+						.qr-card .label{font-family:'Geist Mono';font-size:10px;margin-top:8px;color:#888;letter-spacing:0.08em;text-transform:uppercase}
+						.qr-card .handle{font-size:12px;font-weight:600;color:#111;margin-top:2px;word-break:break-all}
+						.pastel-note{margin-top:14px;background:var(--blue);border-radius:18px;padding:18px 20px}
+						.pastel-note h3{font-family:'Instrument Serif';font-size:22px;font-weight:400}
+						.pastel-note p{font-size:13px;color:#4a5a6b;margin-top:4px}
+						/* ABOUT */
+						.about{background:#111;color:#fdfbf7}
+						.grid2{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+						.about h2{font-family:'Instrument Serif';font-size:clamp(36px,5.5vw,62px);line-height:0.92;font-weight:400}
+						/* PROJECTS */
+						.projects{background:var(--cream)}
+						.projects h2{font-family:'Instrument Serif';font-size:clamp(36px,5.5vw,60px);font-weight:400;margin-bottom:32px}
+						.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+						.card{background:white;border:1px solid #ece8e1;border-radius:20px;padding:26px}
+						.card h3{font-family:'Instrument Serif';font-size:22px;font-weight:400;margin-bottom:8px}
+						.card p{font-size:13px;color:#666;line-height:1.6}
+						/* CONTACT */
+						.contact{background:var(--sage)}
+						.btn{padding:13px 22px;border-radius:100px;font-size:13px;font-weight:500;text-decoration:none;display:inline-flex;gap:8px;transition:0.2s;font-family:'Geist'}
+						.btn-dark{background:#111;color:white}
+						.btn-light{background:white;color:#111;border:1px solid rgba(0,0,0,0.08)}
+						.btn:hover{transform:translateY(-2px)}
+						.counter{margin-top:20px;background:white;border:1px solid #d0cec0;padding:12px 18px;border-radius:100px;display:inline-flex;gap:10px;align-items:center;font-family:'Geist Mono';font-size:12px;color:#666}
+						.dot{width:8px;height:8px;background:var(--green);border-radius:50%;animation:pulse 2s infinite}
+						@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(0,201,80,0.4)}70%{box-shadow:0 0 0 8px rgba(0,201,80,0)}100%{box-shadow:0 0 0 0 rgba(0,201,80,0)}}
+						.qr-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+						.qr-row .qr-card{width:110px}
+						@media(max-width:900px){
+						.hero-grid{grid-template-columns:1fr;gap:32px}
+						.grid2{grid-template-columns:1fr}
+						.cards{grid-template-columns:1fr}
+						.slide{min-height:auto;padding:60px 20px}
+						.qr-row .qr-card{width:calc(50% - 6px)}
+						}
+					</style>
+				</head>
+	<body>
+
+		<section class="slide hero">
+			<div class="container">
+				<div class="hero-grid">
+					<div>
+						<div class="eyebrow">DanaO City, Cebu — Portfolio 2026</div>
+						<h1>
+							Dawn <i>builds</i><br>
+								<span class="hl">cloud</span> things.
+						</h1>
+						<p>Learning AWS by building real things. Serverless infra. Founder of dwnnts. I turn errors into edge-deployed sites.</p>
+						<div class="meta">
+							<div>
+								Location —<b>Danao City, Cebu, PH</b>
+							</div>
+							<div>
+								Focus —<b>AWS S3 • CloudFront • Lambda • DynamoDB</b>
+							</div>
+							<div>
+								Status —<b style="display:inline-flex;align-items:center;gap:6px">
+									<span class="dot"></span> Live + Counting
+								</b>
+							</div>
+						</div>
+						<div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">
+							<a class="btn btn-dark" href="https://github.com/dwnnts" target="_blank">GitHub @dwnnts</a>
+							<a class="btn btn-light" href="https://www.linkedin.com/in/trisha-dawn-salazar-951989188/" target="_blank">LinkedIn ↗</a>
+							<a class="btn btn-light" href="https://instagram.com/dwnnts" target="_blank">IG @dwnnts</a>
+						</div>
+					</div>
+
+					<div>
+						<div class="qr-wrap">
+							<div class="qr-card">
+								<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASIAAAEiCAIAAADS3EjhAAAE8ElEQVR4nO3dQY7bMBAAwTjI/7+8+QE3yGyDFFV1tyXLbvDgAfn5+vr6BZR+774BuJ/MICczyMkMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHIyg5zMICczyMkMcjKDnMwgJzPI/Zm8+PP5/NR9HGKyM8r6aazfeddr17q7eqLJk7SaQU5mkJMZ5GQGOZlBTmaQkxnkZAY5mUFuNAWyduZZM0+cTrhvGuNtvw2rGeRkBjmZQU5mkJMZ5GQGOZlBTmaQkxnkwimQte4f927C4G3TGLvu+Ym/jTWrGeRkBjmZQU5mkJMZ5GQGOZlBTmaQkxnktk2B3Kc7mWXXdc/cseOJrGaQkxnkZAY5mUFOZpCTGeRkBjmZQU5mkDMF8mO6fTV2TWPsmmu5j9UMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHLbpkDumyE488yXM+9q7b7fhtUMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHLhFMgT5w8mJnuBPPG1E2/7bVjNICczyMkMcjKDnMwgJzPIyQxyMoOczCD3uW/fhY5TXfg/VjPIyQxyMoOczCAnM8jJDHIyg5zMICczyI2mQM7cZ2Kim4p44rPqfhu77Jp6sZpBTmaQkxnkZAY5mUFOZpCTGeRkBjmZQS48EWaiO+Vkbdesxpk7dkzuatc3uLbrulYzyMkMcjKDnMwgJzPIyQxyMoOczCAnM8iNpkDOnIq4bxeKXU/jzOmTtV3Pec1qBjmZQU5mkJMZ5GQGOZlBTmaQkxnkZAa50Ykw37x1No2xazph4m3TGBNnfl5TIHA0mUFOZpCTGeRkBjmZQU5mkJMZ5GQGuXAK5JsLH7nbx5k7STzx806ue99vw2oGOZlBTmaQkxnkZAY5mUFOZpCTGeRkBrnRiTC75gAmnnh+ypkTJGu75jy6105YzSAnM8jJDHIyg5zMICczyMkMcjKDnMwgN5oCWXvbnMeueYuJM/cv2fUknQgDDyYzyMkMcjKDnMwgJzPIyQxyMoOczCAXToGsPfEskjPfea2bbDhzymfy2u6erWaQkxnkZAY5mUFOZpCTGeRkBjmZQU5mkNs2BXLffg/dSSXds3ri/iVrk2/BiTDwYDKDnMwgJzPIyQxyMoOczCAnM8jJDHKf7p/v+zjF5t/feeLMu5qwmkFOZpCTGeRkBjmZQU5mkJMZ5GQGOZlBbjQFct9OEmeevTK57tpkRuSJr52YfINWM8jJDHIyg5zMICczyMkMcjKDnMwgJzPIhSfCnLkrw2RK4L7phM6uqZdd38Ka1QxyMoOczCAnM8jJDHIyg5zMICczyMkMcuEUyNrbpiLWnrgjy67rdvuIdKxmkJMZ5GQGOZlBTmaQkxnkZAY5mUFOZpDbNgVyn11noKzddxJNt5vLmhNh4Ggyg5zMICczyMkMcjKDnMwgJzPIyQxypkB+TDfnsesUm7VuvqR7GrvOi7GaQU5mkJMZ5GQGOZlBTmaQkxnkZAY5mUFu2xTI285teeJ1uwmSt50HZDWDnMwgJzPIyQxyMoOczCAnM8jJDHIyg1w4BdL907/LmZ+o2xvjzDmPM6+7ZjWDnMwgJzPIyQxyMoOczCAnM8jJDHIyg9znzL0T4CZWM8jJDHIyg5zMICczyMkMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHIyg5zMICczyMkMcjKD3F+yMoVjvhQvYQAAAABJRU5ErkJggg==" alt="GitHub QR">
+									<div class="label">GitHub</div>
+									<div class="handle">github.com/dwnnts</div>
+							</div>
+							<div class="qr-card">
+								<img src="data:image/png;base64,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" alt="LinkedIn QR">
+									<div class="label">LinkedIn</div>
+									<div class="handle">Trisha Dawn Salazar</div>
+							</div>
+							<div class="qr-card">
+								<img src="data:image/png;base64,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" alt="IG QR">
+									<div class="label">Instagram</div>
+									<div class="handle">@dwnnts</div>
+							</div>
+							<div class="qr-card">
+								<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUoAAAFKCAIAAAD0S4FSAAAGHElEQVR4nO3dQY4bORAAwdXC///y7NUHg/aCriE7O+I+I6mlBC+F4ufr6+sfoOjf028AmCJvyJI3ZMkbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2T92Pnjz+fzt97HJU5tnls/yfW7mvsWdp7GqXflN/kzpzdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2RtTa2t3Xn36KmppidOU+3M0q2d+m287Tfp9IYseUOWvCFL3pAlb8iSN2TJG7LkDVnyhqzBqbW1OzeErT3xPe9sJpubS5t73R1P/H7XnN6QJW/IkjdkyRuy5A1Z8oYseUOWvCFL3pB1bGqt5879YXOTWHOTZ3fOtD2R0xuy5A1Z8oYseUOWvCFL3pAlb8iSN2TJG7JMrf01d27q2plpMz32dE5vyJI3ZMkbsuQNWfKGLHlDlrwhS96QJW/IOja1ZubpZ3fuaVvbmdI7tR9urfebdHpDlrwhS96QJW/IkjdkyRuy5A1Z8oYseUPW4NTaqdmjU+YmsXZ2nt35t6fc+a7mOL0hS96QJW/IkjdkyRuy5A1Z8oYseUOWvCFra2qtt5vqFHdx/mzuRtS3cXpDlrwhS96QJW/IkjdkyRuy5A1Z8oYseUPWZ+6OyCfu4pqbeTq18+xt3va7WnN6Q5a8IUvekCVvyJI3ZMkbsuQNWfKGLHlD1tbU2m/+9cb80BMnseY+76lJrLmJRv7czrfg9IYseUOWvCFL3pAlb8iSN2TJG7LkDVnyhqytG0JPzWmd2g+3Y+7zzs2HzT2rO7/B3k47pzdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2RtTa2t3Xnb5qnZoydOy53yxGd150yb0xuy5A1Z8oYseUOWvCFL3pAlb8iSN2TJG7IGp9bW3naf5vpdvW1r3RMnwNbmfnVuCAV+Qd6QJW/IkjdkyRuy5A1Z8oYseUOWvCHrc+eE0J0zQHduJrtzp92dz2rO3NMwtQb8grwhS96QJW/IkjdkyRuy5A1Z8oYseUPW1tTaqVmcJ8603bl7rPckT/3nOzm9IUvekCVvyJI3ZMkbsuQNWfKGLHlDlrwh65G71u58z2unZtqeOEu3dmqmbe3O36TTG7LkDVnyhix5Q5a8IUvekCVvyJI3ZMkbsi6dWlu7c4prh+mx7/G2iTenN2TJG7LkDVnyhix5Q5a8IUvekCVvyJI3ZA3eEHrqXssnzh7NzcOtnZrS48/t/K6c3pAlb8iSN2TJG7LkDVnyhix5Q5a8IUvekPXj1As/cfJs/Z/nPtHcbNmdG8JOfYNzTm2ec3pDlrwhS96QJW/IkjdkyRuy5A1Z8oYseUPWsam1O+/i3PnbnZm2OW+7qXPtzqcxx+kNWfKGLHlDlrwhS96QJW/IkjdkyRuy5A1Zr9u1dmpeas7c/N/Of17/7Z0b0ebMPck1pzdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2R9njindcqpDXCnJu12XvfObXlrvc/r9IYseUOWvCFL3pAlb8iSN2TJG7LkDVnyhqytXWtv24k1N7f0xLm0O935iU69rtMbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuyBm8IvXPm6dRs2Z2v27sD9M4Jv7l7Wtec3pAlb8iSN2TJG7LkDVnyhix5Q5a8IUvekLV1Q+gTb1S8c/bozg1ha3PvubfDb23u+3V6Q5a8IUvekCVvyJI3ZMkbsuQNWfKGLHlD1uCuNb7HqT1ea3Mzbadm+ObmHeeeldMbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuyTK19kzt3y526A3TuaTzx7lG71oD/Td6QJW/IkjdkyRuy5A1Z8oYseUOWvCHr2NTanbdert15y+epCbCdmbad11174va4OU5vyJI3ZMkbsuQNWfKGLHlDlrwhS96QJW/IGpxam5umOuXODWGnZunmbsy8813Nve4cpzdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2R97twRBexzekOWvCFL3pAlb8iSN2TJG7LkDVnyhix5Q5a8IUvekCVvyJI3ZMkbsuQNWfKGLHlDlrwhS96Q9R+nxieRMvKPzQAAAABJRU5ErkJggg==" alt="Email QR">
+									<div class="label">Email</div>
+									<div class="handle" style="font-size:10px">trishadawnsalazar@gmail.com</div>
+							</div>
+						</div>
+						<div class="pastel-note">
+							<h3>Scan to connect →</h3>
+							<p>All QR codes work live. Test with your phone camera right now.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="slide about">
+			<div class="container">
+				<div class="grid2">
+					<div>
+						<h2>
+							About —<br>
+								<i style="color:#777;font-family:'Instrument Serif';font-style:italic">real infra, not just tutorials.</i>
+						</h2>
+						<p style="margin-top:20px;color:#aaa;line-height:1.7;font-weight:300">I'm Dawn from Danao. I build pastel, minimal, brutally fast sites on AWS. No WordPress, no servers, just S3 + CloudFront + Lambda + DynamoDB.</p>
+						<p style="margin-top:12px;color:white">Currently open for cloud internships & freelance.</p>
+					</div>
+					<div style="background:#1b1b1b;border:1px solid #2a2a2a;border-radius:20px;padding:24px">
+						<div style="font-family:'Geist Mono';font-size:11px;color:#666;margin-bottom:14px">SYSTEM.LOG — DANAO</div>
+						<div style="font-family:'Geist Mono';font-size:12px;line-height:2.2;color:#888">
+							<div>✔ S3: dwnnts-portfolio-2026</div>
+							<div>✔ CloudFront: ESHEODUKZZ7AY</div>
+							<div>✔ Lambda: visitor-counter [LIVE]</div>
+							<div>
+								✔ DynamoDB: count = <span id="count-hero" style="color:white">...</span>
+							</div>
+							<div style="color:white;margin-top:8px">> All systems operational</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="slide projects">
+			<div class="container">
+				<h2>
+					Projects that <i style="font-style:italic;color:#aaa">ship</i>
+				</h2>
+				<div class="cards">
+					<div class="card">
+						<div style="font-family:'Geist Mono';font-size:10px;color:#aaa">01</div>
+						<h3>Serverless Portfolio</h3>
+						<p>Responsive, pastel minimal. S3 + CloudFront global CDN. Works on iPhone Safari.</p>
+					</div>
+					<div class="card" style="background:var(--blue)">
+						<div style="font-family:'Geist Mono';font-size:10px;color:#6a7d9a">02</div>
+						<h3>Visitor Counter</h3>
+						<p>Your Lambda URL. Python 3.12 + DynamoDB. Live count on every refresh.</p>
+					</div>
+					<div class="card" style="background:var(--peach)">
+						<div style="font-family:'Geist Mono';font-size:10px;color:#8a6a5a">03</div>
+						<h3>dwnnts Brand</h3>
+						<p>QR portfolio system. Next: Route53 + SES contact form.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="slide contact">
+			<div class="container">
+				<div style="max-width:720px">
+					<div class="eyebrow">Connect — Scan or Click</div>
+					<h2 style="font-family:'Instrument Serif';font-size:clamp(38px,6vw,72px);line-height:0.9;font-weight:400">
+						Based in Danao.<br>
+							Available <i style="font-style:italic;color:#6b7d6b">everywhere.</i>
+					</h2>
+
+					<div class="counter">
+						<span class="dot"></span> LIVE VISITORS: <b id="visitor-count" style="color:#111">...</b> — powered by Lambda + DynamoDB
+					</div>
+
+					<div class="qr-row">
+						<div class="qr-card">
+							<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASIAAAEiCAIAAADS3EjhAAAE8ElEQVR4nO3dQY7bMBAAwTjI/7+8+QE3yGyDFFV1tyXLbvDgAfn5+vr6BZR+774BuJ/MICczyMkMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHIyg5zMICczyMkMcjKDnMwgJzPI/Zm8+PP5/NR9HGKyM8r6aazfeddr17q7eqLJk7SaQU5mkJMZ5GQGOZlBTmaQkxnkZAY5mUFuNAWyduZZM0+cTrhvGuNtvw2rGeRkBjmZQU5mkJMZ5GQGOZlBTmaQkxnkwimQte4f927C4G3TGLvu+Ym/jTWrGeRkBjmZQU5mkJMZ5GQGOZlBTmaQkxnktk2B3Kc7mWXXdc/cseOJrGaQkxnkZAY5mUFOZpCTGeRkBjmZQU5mkDMF8mO6fTV2TWPsmmu5j9UMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHLbpkDumyE488yXM+9q7b7fhtUMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHLhFMgT5w8mJnuBPPG1E2/7bVjNICczyMkMcjKDnMwgJzPIyQxyMoOczCD3uW/fhY5TXfg/VjPIyQxyMoOczCAnM8jJDHIyg5zMICczyI2mQM7cZ2Kim4p44rPqfhu77Jp6sZpBTmaQkxnkZAY5mUFOZpCTGeRkBjmZQS48EWaiO+Vkbdesxpk7dkzuatc3uLbrulYzyMkMcjKDnMwgJzPIyQxyMoOczCAnM8iNpkDOnIq4bxeKXU/jzOmTtV3Pec1qBjmZQU5mkJMZ5GQGOZlBTmaQkxnkZAa50Ykw37x1No2xazph4m3TGBNnfl5TIHA0mUFOZpCTGeRkBjmZQU5mkJMZ5GQGuXAK5JsLH7nbx5k7STzx806ue99vw2oGOZlBTmaQkxnkZAY5mUFOZpCTGeRkBrnRiTC75gAmnnh+ypkTJGu75jy6105YzSAnM8jJDHIyg5zMICczyMkMcjKDnMwgN5oCWXvbnMeueYuJM/cv2fUknQgDDyYzyMkMcjKDnMwgJzPIyQxyMoOczCAXToGsPfEskjPfea2bbDhzymfy2u6erWaQkxnkZAY5mUFOZpCTGeRkBjmZQU5mkNs2BXLffg/dSSXds3ri/iVrk2/BiTDwYDKDnMwgJzPIyQxyMoOczCAnM8jJDHKf7p/v+zjF5t/feeLMu5qwmkFOZpCTGeRkBjmZQU5mkJMZ5GQGOZlBbjQFct9OEmeevTK57tpkRuSJr52YfINWM8jJDHIyg5zMICczyMkMcjKDnMwgJzPIhSfCnLkrw2RK4L7phM6uqZdd38Ka1QxyMoOczCAnM8jJDHIyg5zMICczyMkMcuEUyNrbpiLWnrgjy67rdvuIdKxmkJMZ5GQGOZlBTmaQkxnkZAY5mUFOZpDbNgVyn11noKzddxJNt5vLmhNh4Ggyg5zMICczyMkMcjKDnMwgJzPIyQxypkB+TDfnsesUm7VuvqR7GrvOi7GaQU5mkJMZ5GQGOZlBTmaQkxnkZAY5mUFu2xTI285teeJ1uwmSt50HZDWDnMwgJzPIyQxyMoOczCAnM8jJDHIyg1w4BdL907/LmZ+o2xvjzDmPM6+7ZjWDnMwgJzPIyQxyMoOczCAnM8jJDHIyg9znzL0T4CZWM8jJDHIyg5zMICczyMkMcjKDnMwgJzPIyQxyMoOczCAnM8jJDHIyg5zMICczyMkMcjKD3F+yMoVjvhQvYQAAAABJRU5ErkJggg==">
+								<div class="label">GitHub</div>
+								<div class="handle">dwnnts</div>
+						</div>
+						<div class="qr-card">
+							<img src="data:image/png;base64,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">
+								<div class="label">LinkedIn</div>
+								<div class="handle">Dawn Salazar</div>
+						</div>
+						<div class="qr-card">
+							<img src="data:image/png;base64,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">
+								<div class="label">IG</div>
+								<div class="handle">@dwnnts</div>
+						</div>
+						<div class="qr-card">
+							<img src="data:image/png;base64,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">
+								<div class="label">Email</div>
+								<div class="handle" style="font-size:9px">trishadawnsalazar@gmail.com</div>
+						</div>
+						<div class="qr-card">
+							<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUoAAAFKCAIAAAD0S4FSAAAGI0lEQVR4nO3dMY5jNxBAQcvw/a+8Th0YXAMcms2nqlwjfY0emDSan1+/fv0BFP15+wMAp8gbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2TJG7LkDVl/7bz48/n81OcYYr157sXnnflEO59q5hOds7MN0ekNWfKGLHlDlrwhS96QJW/IkjdkyRuy5A1ZW1NrazPvHt2Zajo3L3VrEqv3RGu93+Sa0xuy5A1Z8oYseUOWvCFL3pAlb8iSN2TJG7IOTq2t3ZrEmmlnu9it9+3NtPV+k05vyJI3ZMkbsuQNWfKGLHlDlrwhS96QJW/Iuja19qJvu7ny3POuX/vi3OFMTm/IkjdkyRuy5A1Z8oYseUOWvCFL3pAlb8gytRb34rQcP8XpDVnyhix5Q5a8IUvekCVvyJI3ZMkbsuQNWdem1nr7tM7d8jlzb9nOPNytG1HXer9JpzdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2QdnFr7ti1f527M3HHrls9br137tt+k0xuy5A1Z8oYseUOWvCFL3pAlb8iSN2TJG7I+vf1S5+zMPO3Mae2YuWttzW/ypzi9IUvekCVvyJI3ZMkbsuQNWfKGLHlDlrwha2vXWm9/2I5bu8d2nPsPnnuimfvSbt0Au+b0hix5Q5a8IUvekCVvyJI3ZMkbsuQNWfKGrGu71m5NvO2YuV1s5hTX2osTfreYWgP+hbwhS96QJW/IkjdkyRuy5A1Z8oYseUPW1q61tVuzR+cmos4597zn3vfbvHjXqtMbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuyrt0Qem56bOZc2i3f9j2fe6IXN8A5vSFL3pAlb8iSN2TJG7LkDVnyhix5Q5a8IevgrrW1WxvCbs0P3Zqm2vnLt7aL3Zp3fHHSbs3pDVnyhix5Q5a8IUvekCVvyJI3ZMkbsuQNWZ/e/ZIzZ61u/eVz73vrVtO1mb/JHTvfldMbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuyhu5am7lN7dYU161JrBfvxPSp/snpDVnyhix5Q5a8IUvekCVvyJI3ZMkbsuQNWVu71n7zp0fu4lqbOXl27sbMmXNpL+54W7v1mZ3ekCVvyJI3ZMkbsuQNWfKGLHlDlrwhS96QtbVr7da9lmszp6m+bQfYixNvt36x597X6Q1Z8oYseUOWvCFL3pAlb8iSN2TJG7LkDVkHbwi9NZm089pb02Pn9P4LM2cHd76Nc7N0Tm/IkjdkyRuy5A1Z8oYseUOWvCFL3pAlb8g6eEPob974wcmktXNzSzPfd8fMe2nXZk7arTm9IUvekCVvyJI3ZMkbsuQNWfKGLHlDlrwh6+CutZlenNKb+b63Jt5mzh3O3OHn9IYseUOWvCFL3pAlb8iSN2TJG7LkDVnyhqytXWu3NoTtmLkTa+bNpL6N/84NocD/St6QJW/IkjdkyRuy5A1Z8oYseUOWvCFra9farcmzHTOn5dZubWLr3cS6dmsf3jlOb8iSN2TJG7LkDVnyhix5Q5a8IUvekCVvyNqaWntxJ9bazA1ht77nmbders3cAHdr4s3pDVnyhix5Q5a8IUvekCVvyJI3ZMkbsuQNWVtTa2szd1Odmz26tV1s5oawmd/VzL98jtMbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuyDk6trb04tzRzu9iOmRNva7f+C+fuSz33PTu9IUvekCVvyJI3ZMkbsuQNWfKGLHlDlrwh69rU2ovOTSbNvF105hOtzZweu/WpnN6QJW/IkjdkyRuy5A1Z8oYseUOWvCFL3pBlau3HzJzimunF72rmp1pzekOWvCFL3pAlb8iSN2TJG7LkDVnyhix5Q9a1qbWZt0+ec+t5d953Paf14ia2c2Y+r9MbsuQNWfKGLHlDlrwhS96QJW/IkjdkyRuyDk6t9SaTdp7o3PTYzmtnztLd+swzbzXd4fSGLHlDlrwhS96QJW/IkjdkyRuy5A1Z8oasz7ftPIPv4fSGLHlDlrwhS96QJW/IkjdkyRuy5A1Z8oYseUOWvCFL3pAlb8iSN2TJG7LkDVnyhix5Q5a8IetvcC8D0G8tbo4AAAAASUVORK5CYII=">
+								<div class="label">Portfolio</div>
+								<div class="handle">Live Site</div>
+						</div>
+					</div>
+
+					<div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">
+						<a class="btn btn-dark" href="mailto:trishadawnsalazar@gmail.com">trishadawnsalazar@gmail.com</a>
+						<a class="btn btn-light" href="https://github.com/dwnnts">GitHub ↗</a>
+						<a class="btn btn-light" href="https://www.linkedin.com/in/trisha-dawn-salazar-951989188/">LinkedIn ↗</a>
+						<a class="btn btn-light" href="https://instagram.com/dwnnts">Instagram ↗</a>
+					</div>
+
+					<div style="margin-top:36px;font-family:'Geist Mono';font-size:11px;color:#7a8a7a">© 2026 DWNNTS • Danao City, Cebu • Pastel minimal + Serverless • Built at night</div>
+				</div>
+			</div>
+		</section>
+
+		<script>
+			const LAMBDA_URL='https://7zrceeyv6dze3yw7fcmw235oha0wgexm.lambda-url.ap-southeast-1.on.aws/';
+			async function updateCounter(){
+			try{
+			const res=await fetch(LAMBDA_URL);
+			const data=await res.json();
+			let c=data.count;
+			if(data.body){try{c=JSON.parse(data.body).count}catch(e){}}
+			document.getElementById('visitor-count').innerText=c;
+			const h=document.getElementById('count-hero');
+			if(h) h.innerText=c;
+			}catch(e){document.getElementById('visitor-count').innerText='1,000+';}
+			}
+			updateCounter();
+		</script>
+	</body>
+</html>
